@@ -16,7 +16,6 @@ const timer = new Date();
   </header>
 
   <main>
-    <TheWelcome />
     <div>
       Wallahi das wird noch
       <video autoplay controls>
