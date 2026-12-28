@@ -1,10 +1,16 @@
 <!DOCTYPE html>
 <html>
   <body>
-    Wallahi das wird noch
-    <video autoplay controls>
-      <source src= "wabbit.mp4" type = "video/mp4">
-    </video>
+    <div id="app">
+      Wallahi das wird noch
+      <video autoplay controls>
+        <source src="wabbit.mp4" type="video/mp4">
+      </video>
+    </div>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+    <script>
+      Vue.createApp({}).mount('#app')
+    </script>
   </body>
   
 </html>
