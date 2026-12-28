@@ -46,3 +46,7 @@ npm run build
 ```sh
 npm run lint
 ```
+
+## Deploy to GitHub Pages
+
+The `main` branch is built and deployed automatically by the workflow in `.github/workflows/deploy.yml` (or manually with `workflow_dispatch`). In the repository settings, go to **Settings → Pages → Build and deployment** and set **Source** to **GitHub Actions**. The published site is available at <https://jgibitz.github.io/stopdoomscrolling/>.

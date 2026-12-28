@@ -4,15 +4,6 @@ import TheWelcome from './components/TheWelcome.vue'
 import wabbitVideo from '../../wabbit.mp4'
 const timer = new Date();
 
-function formatTimeHM(milis: number): string {
-  const pad = (num: number): string => num < 10 ? `0${num}` : String(num)
-
-  const H = pad(Math.floor(milis/(3600*1000)))
-  const M = pad((milis/1000) % 60)
-
-  return `${H}:${M}`
-}
-
 </script>
 
 <template>
