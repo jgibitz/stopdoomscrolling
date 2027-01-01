@@ -1,8 +1,13 @@
 <script setup lang="ts">
 import HelloWorld from './components/HelloWorld.vue'
-import TheWelcome from './components/TheWelcome.vue'
 import wabbitVideo from '../../wabbit.mp4'
 const timer = new Date();
+const hours = timer.getHours()
+const minutes = timer.getMinutes()
+
+function pad(num: number): string{
+  return `${num < 10 ? '0' : ''} ${num}`
+}
 
 </script>
 
@@ -11,7 +16,9 @@ const timer = new Date();
     <img alt="Vue logo" class="logo" src="./assets/logo.svg" width="125" height="125" />
 
     <div class="wrapper">
-      <HelloWorld :msg='`Es ist ${timer.getHours().toString()}:${timer.getMinutes().toString()}`' />
+      <HelloWorld
+        :msg='`Es ist
+      ${pad(hours)}:${pad(minutes)}`' />
     </div>
   </header>
 
